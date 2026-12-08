@@ -7,4 +7,4 @@ Ich starte diese Software aus Miniconda raus mit einem Enviorment, welches zusä
 
 Fragen an entfernt@example.com
 
-English Translation is comming.
+English Translation is coming.
