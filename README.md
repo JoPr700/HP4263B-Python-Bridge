@@ -1,10 +1,12 @@
-# ba_py
-Diese Software steuert ein HP4263B LCR-Meter über ein GPIP wie das GPIB-USB-HS von National Instruments
+# HP4263B-Python-Bridge
 
-Diese Software ist mit Hilfe von Claude entstanden. Die Basis dieser Software, bis hin zu den ersten Funktionierenden Tests habe ich selber geschrieben.
+This Software controlls a HP4263B LCR-Meter via GPIB with the help of for example the GPIB-USB-HS by National Instruments
 
-Ich starte diese Software aus Miniconda raus mit einem Enviorment, welches zusätzlich pip, pyvisa und openpyxl beinhaltet
+This Software was created with the help of Claude by Anthropic. The first working versions have been written by me, the GUI and Excel implementations come from Claude.
 
-Fragen an entfernt@example.com
+I start this software from miniconda with an enviorment which includes pip, pyvisa and openpyxl.
 
-English Translation is coming.
+Right now the GUI and all comments are in German, English translation is coming.
+
+Questions: entfernt@example.com
+
