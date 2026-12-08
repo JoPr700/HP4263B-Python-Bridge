@@ -7,6 +7,3 @@ This Software was created with the help of Claude by Anthropic. The first workin
 I start this software from miniconda with an enviorment which includes pip, pyvisa and openpyxl.
 
 Right now the GUI and all comments are in German, English translation is coming.
-
-Questions: entfernt@example.com
-
